@@ -1,0 +1,49 @@
+# Canvas
+
+A maintained fork of the WooThemes Canvas WordPress theme with PHP 8.1 compatibility fixes.
+
+- **Current version:** 5.12.0
+- **Upstream version:** WooThemes Canvas 5.11.3 (final release, 2016-10-21)
+- **License:** GNU General Public License v2.0 (see `license.txt`)
+- **Original author:** WooThemes (https://woocommerce.com/), 2009–2016
+
+## What this fork is for
+
+WooThemes Canvas was retired in 2016 and has not received PHP compatibility updates since. This fork keeps the theme runnable on modern PHP without changing its features or design.
+
+## Changes in 5.12.0
+
+PHP 8.1 compatibility:
+
+- Replaced removed `create_function()` with closures in the seven Woo widget registrations (AdSpace, BlogAuthorInfo, Component, Embed, Flickr, Subscribe, WooTabs).
+- Removed redundant `&$this` references in array callables (`wootumblog_postformat`, `woo-hooks` class). No behaviour change; silences PHP 8.x deprecation noise.
+
+See `changelog.txt` for the full history including all upstream WooThemes releases.
+
+## Installation
+
+1. Download the repository as a zip (or `git clone` and zip the working tree).
+2. In WordPress admin: **Appearance → Themes → Add New → Upload Theme**.
+3. Activate.
+
+Tested under WordPress 6.x on PHP 8.1.
+
+## Compatibility status
+
+| PHP version | Status |
+|---|---|
+| 7.4 | Compatible |
+| 8.0 | Compatible (this release) |
+| 8.1 | Compatible (this release) |
+| 8.2 | Loads. May log deprecation notices for dynamic-property usage on legacy widget classes. Not yet audited. |
+| 8.3+ | Untested. |
+
+## Known limitations
+
+- No active feature development. This fork is maintenance-only.
+- Some integrations (Flickr widget, third-party shortcodes) target APIs that have since been retired upstream and may no longer function regardless of theme version.
+- The theme was originally a commercial WooThemes product; it is redistributed here under its declared GPL v2 license.
+
+## Reporting issues
+
+Open an issue at https://github.com/abnercalapiz/canvas/issues with the PHP version, WordPress version, and a minimal reproduction. PRs for further compatibility fixes are welcome.
