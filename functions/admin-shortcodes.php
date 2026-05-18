@@ -125,7 +125,7 @@ function woo_remove_dropcap_from_excerpts ( $text ) {
 	global $post;
 	$original_text = $text; // Make a backup of the info passed through.
 	remove_shortcode( 'dropcap' );
-	if ( '' != $post->post_excerpt ) {
+	if ( $post instanceof WP_Post && '' != $post->post_excerpt ) {
 		$text = $original_text;
 	} else {
 		$text = get_the_content();
