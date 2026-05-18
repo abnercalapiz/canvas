@@ -2,16 +2,27 @@
 
 A maintained fork of the WooThemes Canvas WordPress theme with PHP 8.1 compatibility fixes.
 
-- **Current version:** 5.12.0
+- **Current version:** 5.12.1
 - **Upstream version:** WooThemes Canvas 5.11.3 (final release, 2016-10-21)
 - **License:** GNU General Public License v2.0 (see `license.txt`)
 - **Original author:** WooThemes (https://woocommerce.com/), 2009–2016
+- **Maintained by:** [Jezweb](https://www.jezweb.com.au/) — distributed via [JezPress](https://jezpress.com/)
 
 ## What this fork is for
 
 WooThemes Canvas was retired in 2016 and has not received PHP compatibility updates since. This fork keeps the theme runnable on modern PHP without changing its features or design.
 
-## Changes in 5.12.0
+It is maintained by [Jezweb](https://www.jezweb.com.au/) for use on client sites that still depend on Canvas, and published through the [JezPress](https://jezpress.com/) plugin and theme distribution service.
+
+## Recent changes
+
+### 5.12.1
+
+PHP 8.1 deprecation fix:
+
+- `woo_remove_dropcap_from_excerpts()` in `functions/admin-shortcodes.php` now guards `$post instanceof WP_Post` before reading `$post->post_excerpt`. Silences the "Attempt to read property on null" warning that fired during WP-CLI `wc product list` and similar contexts where `global $post` is unset. Behaviour preserved.
+
+### 5.12.0
 
 PHP 8.1 compatibility:
 
