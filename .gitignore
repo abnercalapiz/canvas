@@ -1,0 +1,18 @@
+# PHP / WordPress runtime
+error_log
+*.log
+
+# Claude Code harness session data
+.claude/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
