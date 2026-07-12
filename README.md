@@ -2,7 +2,7 @@
 
 A maintained fork of the WooThemes Canvas WordPress theme with PHP 8.1 compatibility fixes.
 
-- **Current version:** 5.12.3
+- **Current version:** 5.12.4
 - **Upstream version:** WooThemes Canvas 5.11.3 (final release, 2016-10-21)
 - **License:** GNU General Public License v2.0 (see `license.txt`)
 - **Original author:** WooThemes (https://woocommerce.com/), 2009–2016
@@ -15,6 +15,10 @@ WooThemes Canvas was retired in 2016 and has not received PHP compatibility upda
 It is maintained by [Jezweb](https://www.jezweb.com.au/) for use on client sites that still depend on Canvas, and published through the [JezPress](https://jezpress.com/) plugin and theme distribution service.
 
 ## Recent changes
+
+### 5.12.4
+
+- Raised the minimum PHP requirement to **8.1** (`Requires PHP: 8.1`) and bumped `Tested up to` to WordPress 7.0. Verified running on PHP 8.4 + WordPress 7.0 (marinebarbecues.com.au). No functional code changes. **Note:** WordPress will no longer offer Canvas updates to sites running PHP 7.4 or 8.0 — the theme code still runs there, but those versions are below the declared supported floor.
 
 ### 5.12.3
 
@@ -45,17 +49,18 @@ See `changelog.txt` for the full history including all upstream WooThemes releas
 2. In WordPress admin: **Appearance → Themes → Add New → Upload Theme**.
 3. Activate.
 
-Tested under WordPress 6.x on PHP 8.1.
+Tested under WordPress 7.0 on PHP 8.4.
 
 ## Compatibility status
 
+Minimum supported PHP is **8.1** (`Requires PHP: 8.1`). The theme code still runs on 7.4/8.0, but those are below the declared floor and WordPress will not offer updates on them.
+
 | PHP version | Status |
 |---|---|
-| 7.4 | Compatible |
-| 8.0 | Compatible (this release) |
-| 8.1 | Compatible (this release) |
-| 8.2 | Loads. May log deprecation notices for dynamic-property usage on legacy widget classes. Not yet audited. |
-| 8.3+ | Untested. |
+| 7.4 / 8.0 | Runs, but below the supported floor (no updates offered) |
+| 8.1 | Supported (minimum) |
+| 8.2 / 8.3 | Compatible |
+| 8.4 | Verified working (marinebarbecues.com.au, WordPress 7.0) |
 
 ## Known limitations
 

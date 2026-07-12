@@ -1,5 +1,10 @@
 *** Canvas Changelog ***
 
+2026.07.12 - version 5.12.4
+* Change - Raised the minimum PHP requirement to 8.1 (Requires PHP: 8.1). Verified running on PHP 8.4 with WordPress 7.0 (marinebarbecues.com.au). Note: WordPress will no longer offer Canvas updates to sites running PHP 7.4 or 8.0.
+* Update - Tested up to WordPress 7.0.
+  style.css
+
 2026.07.12 - version 5.12.3
 * Note - Canvas is compatible with PHP 8.0 and 8.1. The compatibility fixes that made this possible landed across 5.12.0-5.12.1 (closures replacing the removed create_function(), null-guarded excerpt handling). This release carries no functional code changes; it refreshes the update metadata and re-confirms PHP 8.0/8.1 support through the JezPress updater. PHP 8.2+ loads but is not yet fully audited.
 
