@@ -1,5 +1,8 @@
 *** Canvas Changelog ***
 
+2026.07.12 - version 5.12.3
+* Note - Canvas is compatible with PHP 8.0 and 8.1. The compatibility fixes that made this possible landed across 5.12.0-5.12.1 (closures replacing the removed create_function(), null-guarded excerpt handling). This release carries no functional code changes; it refreshes the update metadata and re-confirms PHP 8.0/8.1 support through the JezPress updater. PHP 8.2+ loads but is not yet fully audited.
+
 2026.07.12 - version 5.12.2
 * New - Added JezPress auto-update support. The theme now checks updates.jezpress.com and surfaces theme updates in Appearance > Themes.
   functions.php
