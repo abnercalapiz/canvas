@@ -1,5 +1,10 @@
 *** Canvas Changelog ***
 
+2026.07.12 - version 5.12.2
+* New - Added JezPress auto-update support. The theme now checks updates.jezpress.com and surfaces theme updates in Appearance > Themes.
+  functions.php
+  includes/plugin-update-checker/ (Plugin Update Checker library v5.5, MIT)
+
 2026.05.18 - version 5.12.1
 * Fix - PHP 8.1: guard `$post instanceof WP_Post` before reading `$post->post_excerpt` in `woo_remove_dropcap_from_excerpts`. Silences "Attempt to read property on null" deprecation warning surfaced via WP-CLI `wc product list` and other contexts where `global $post` is null. Behaviour preserved.
   functions/admin-shortcodes.php

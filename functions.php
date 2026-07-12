@@ -58,6 +58,15 @@ foreach ( $includes as $i ) {
 /* You can add custom functions below */
 /*-----------------------------------------------------------------------------------*/
 
+// Theme update checker - updates from updates.jezpress.com
+require get_template_directory() . '/includes/plugin-update-checker/plugin-update-checker.php';
+use YahnisElsts\PluginUpdateChecker\v5\PucFactory;
+
+$canvasUpdateChecker = PucFactory::buildUpdateChecker(
+	'https://updates.jezpress.com/api/v1/theme/canvas/update.json',
+	__FILE__,
+	'canvas'
+);
 
 
 
